@@ -1421,4 +1421,18 @@ tr:nth-child(even) {
         grid-column: span 1;
     }
 }
-
+input:invalid{
+    background-color: rgb(250, 89, 89);
+}
+form:invalid{
+    border: 5px solid rgb(250, 89, 89);
+}
+input:valid{
+    background-color: rgb(191, 236, 122);
+}
+form:valid{
+    border: 5px solid rgb(191, 236, 122);
+}
+input:required{
+    border-color: violet;
+}
