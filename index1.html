@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inicio</title>
+    <link rel="stylesheet" href="./styles.css">
+</head>
+
+<body>
+
+    <header>
+        <section class="primer_encabezado">
+
+            <div class="h1-p1">
+                <h1 class="primer-titulo">Estime de Costos de su Proyecto de Software al Instante</h1>
+
+                <p class="primer-titulo">
+                    Obtenga una previsión precisa y transparente para impulsar su desarrollo digital
+                </p>
+
+                <nav class="nav">
+                    <a class="nav-completo" href="./index2.html">Comenzar</a>
+                </nav>
+            </div>
+
+            <div class="imagen1">
+                <img src="https://cdn-icons-png.flaticon.com/512/6062/6062646.png" alt="Software">
+            </div>
+
+            <!-- ============================================================
+                 EXAMEN 5: Galería Responsive con CSS Grid
+                 Objetivo: Grid responsive con auto-fit + minmax + dense,
+                 sin depender de múltiples media queries. Solo HTML y CSS.
+                 ============================================================ -->
+
+            <!--
+                EXAMEN 5 - Cómo funciona la galería con CSS Grid avanzado:
+                1. .galeria-grid usa grid-template-columns: repeat(auto-fit, minmax(250px, 1fr))
+                   → se crean tantas columnas como quepan; se adapta automáticamente al viewport
+                2. grid-auto-flow: dense → rellena huecos cuando hay tarjetas de distinto tamaño,
+                   evitando espacios vacíos en la grilla
+                3. .galeria-card-grande ocupa 2 columnas con grid-column: span 2 (tarjeta destacada)
+                4. aspect-ratio en las imágenes/iconos mantiene proporciones correctas en todo tamaño
+                5. Sin media queries extra: la grilla se reorganiza sola en cualquier pantalla
+            -->
+            <div class="contenedor-cards galeria-grid">
+
+                <!-- Tarjeta grande destacada (ocupa 2 columnas) -->
+                <div class="card galeria-card-grande">
+                    <img src="./tuerca.webp" alt="Precisión" style="aspect-ratio: 1/1; object-fit: cover;">
+                    <h2>Precisión Inigualable</h2>
+                    <p>Algoritmos avanzados para cálculos exactos y resultados confiables en cada estimación.</p>
+                </div>
+
+                <!-- Tarjeta normal -->
+                <div class="card">
+                    <img src="./Reloj.png" alt="Velocidad" style="aspect-ratio: 1/1; object-fit: cover;">
+                    <h2>Resultados Rápidos</h2>
+                    <p>Ahorre tiempo con estimaciones en minutos.</p>
+                </div>
+
+                <!-- Tarjeta normal -->
+                <div class="card">
+                    <img src="./Escudo.png" alt="Transparencia" style="aspect-ratio: 1/1; object-fit: cover;">
+                    <h2>Transparencia Total</h2>
+                    <p>Sin costos ocultos, desglose detallado.</p>
+                </div>
+
+                <!-- Tarjetas adicionales para demostrar auto-fit y dense -->
+                <div class="card">
+                    <img src="https://cdn-icons-png.flaticon.com/512/2920/2920277.png" alt="Soporte" style="aspect-ratio: 1/1; object-fit: cover; width:70px;">
+                    <h2>Soporte 24/7</h2>
+                    <p>Acompañamiento en cada etapa del proyecto.</p>
+                </div>
+
+                <div class="card">
+                    <img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png" alt="Equipo" style="aspect-ratio: 1/1; object-fit: cover; width:70px;">
+                    <h2>Equipo Experto</h2>
+                    <p>Desarrolladores certificados y con experiencia.</p>
+                </div>
+
+                <div class="card galeria-card-grande">
+                    <img src="https://cdn-icons-png.flaticon.com/512/1055/1055687.png" alt="Escalabilidad" style="aspect-ratio: 1/1; object-fit: cover; width:70px;">
+                    <h2>Escalabilidad Garantizada</h2>
+                    <p>Arquitectura diseñada para crecer contigo desde el día uno hasta millones de usuarios.</p>
+                </div>
+
+            </div>
+
+        </section>
+    </header>
+<footer class="footer">
+
+    <div class="redes">
+        <a href="" class="red-social">GitHub</a>
+        <a href="" class="red-social">Email</a>
+    </div>
+
+    <p>© 2025 Todos los derechos reservados</p>
+
+</footer>
+</body>
+
+</html>

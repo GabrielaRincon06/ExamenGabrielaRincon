@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Costos</title>
+    <link rel="stylesheet" href="./styles.css">
+</head>
+
+<body>
+
+<section class="seccion tercera_parte">
+
+    <div class="contenedor">
+
+        <div class="contador-de-pasos">
+            <h3>Paso 3 de 4: Costo estimado de gastos</h3>
+
+            <div class="barra-pasos">
+                <div class="line"></div>
+                <div class="line-active" style="width: 50%;"></div>
+
+                <div class="step step-active"></div>
+                <div class="step"></div>
+                <div class="step"></div>
+                <div class="step"></div>
+            </div>
+        </div>
+
+    </div>
+
+    <h2 class="titulo-seccion2">
+        Costo estimado de su software
+    </h2>
+
+    <div class="parent">
+ 
+                <div class="div1">
+                    <div class="skill">
+                        <div class="skill-info">
+                            <span>HTML</span>
+                            <span>90%</span>
+                        </div>
+                        <div class="barra-fondo">
+                            <div class="barra-relleno barra-90"></div>
+                        </div>
+                    </div>
+                </div>
+ 
+                <div class="div2">
+                    <div class="skill">
+                        <div class="skill-info">
+                            <span>CSS</span>
+                            <span>85%</span>
+                        </div>
+                        <div class="barra-fondo">
+                            <div class="barra-relleno barra-85"></div>
+                        </div>
+                    </div>
+                </div>
+ 
+                <div class="div3">
+                    <div class="skill">
+                        <div class="skill-info">
+                            <span>JavaScript</span>
+                            <span>75%</span>
+                        </div>
+                        <div class="barra-fondo">
+                            <div class="barra-relleno barra-75"></div>
+                        </div>
+                    </div>
+                </div>
+ 
+                <div class="div4">
+                    <div class="skill">
+                        <div class="skill-info">
+                            <span>Backend</span>
+                            <span>80%</span>
+                        </div>
+                        <div class="barra-fondo">
+                            <div class="barra-relleno barra-80"></div>
+                        </div>
+                    </div>
+                </div>
+ 
+            </div>
+ 
+    <!-- ============================================================
+         EXAMEN 1: Estado Visual de Tablas y Selectores Avanzados
+         Objetivo: Usar :empty, :has(), :nth-of-type() y estilos
+         avanzados para tablas usando solo HTML y CSS puro.
+         ============================================================ -->
+    <section class="section">
+
+        <h2 class="Section-tittle">Historial de Cotizaciones</h2>
+
+        <!--
+            EXAMEN 1 - La tabla usa:
+            - :empty en td para mostrar "N/A" en celdas vacías (via CSS content)
+            - :has(.advertencia) para destacar filas con advertencias
+            - :has(.error) para destacar filas con errores
+            - :nth-of-type() para estilizar columnas específicas
+            Todo controlado desde styles.css, sin JS ni clases extra en tr/td normales.
+        -->
+        <table class="tabla-historial">
+            <thead>
+                <tr>
+                    <th>Categoría</th>
+                    <th>Descripción</th>
+                    <th>Horas</th>
+                    <th>Costo</th>
+                    <th>Estado</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <!-- Fila normal -->
+                <tr>
+                    <td>Diseño</td>
+                    <td>UX/UI, Wireframing, Prototyping</td>
+                    <td>160</td>
+                    <td>$20,000</td>
+                    <td>Aprobado</td>
+                </tr>
+
+                <!-- Fila con advertencia: :has(.advertencia) cambia el estilo de TODA la fila -->
+                <tr>
+                    <td>Frontend</td>
+                    <td>React, HTML/CSS, Responsive</td>
+                    <td>360</td>
+                    <td>$45,000</td>
+                    <td><span class="advertencia">⚠ Revisión</span></td>
+                </tr>
+
+                <!-- Fila con celda vacía: :empty le pondrá fondo gris y texto "N/A" -->
+                <tr>
+                    <td>Backend</td>
+                    <td></td><!-- celda vacía → :empty la detecta -->
+                    <td>320</td>
+                    <td>$40,000</td>
+                    <td>Aprobado</td>
+                </tr>
+
+                <!-- Fila con error: :has(.error) destaca toda la fila en rojo suave -->
+                <tr>
+                    <td>Testing</td>
+                    <td>Manual &amp; Automated Testing</td>
+                    <td>160</td>
+                    <td></td><!-- celda vacía → :empty -->
+                    <td><span class="error">✖ Error</span></td>
+                </tr>
+
+                <!-- Fila normal -->
+                <tr>
+                    <td>DevOps</td>
+                    <td>CI/CD, Docker, Despliegue</td>
+                    <td>80</td>
+                    <td>$10,000</td>
+                    <td>Aprobado</td>
+                </tr>
+
+                <!-- Fila con varias celdas vacías -->
+                <tr>
+                    <td>Consultoría</td>
+                    <td></td><!-- vacía → N/A -->
+                    <td></td><!-- vacía → N/A -->
+                    <td></td><!-- vacía → N/A -->
+                    <td><span class="advertencia">⚠ Pendiente</span></td>
+                </tr>
+            </tbody>
+        </table>
+
+       <section class="botones">
+   <nav class="nav">
+        <a class="nav-completo" href="./index2.html">Anterior</a>
+    </nav>
+
+    <nav class="nav">
+        <a class="nav-completo" href="./index4.html">Siguiente</a>
+    </nav>
+    </section>
+    </section>
+
+</section>
+
+<footer class="footer">
+
+    <div class="redes">
+        <a href="" class="red-social">GitHub</a>
+        <a href="" class="red-social">Email</a>
+    </div>
+
+    <p>© 2025 Todos los derechos reservados</p>
+
+</footer>
+
+</body>
+
+</html>

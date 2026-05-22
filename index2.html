@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plataforma</title>
+    <link rel="stylesheet" href="./styles.css">
+</head>
+
+<body>
+
+<section class="seccion">
+
+    <div class="contenedor">
+
+        <div class="contador-de-pasos">
+            <h3>Paso 2 de 4: Selección de Plataforma</h3>
+
+            <div class="barra-pasos">
+                <div class="line"></div>
+                <div class="line-active" style="width: 20%;"></div>
+
+                <div class="step step-active"></div>
+                <div class="step"></div>
+                <div class="step"></div>
+                <div class="step"></div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- ============================================================
+         EXAMEN 3: Sistema de Pestañas (Tabs) con Radio Hack
+         Objetivo: Alternar entre secciones de contenido usando solo
+         input[type="radio"] ocultos, :checked y el selector ~ (hermanos).
+         Sin ninguna línea de JavaScript.
+         ============================================================ -->
+
+    <!--
+        EXAMEN 3 - Cómo funciona el Radio Hack:
+        1. Tres <input type="radio"> ocultos (visually-hidden) con el mismo name="plataforma"
+        2. Tres <label> vinculados a cada radio por for/id → funcionan como pestañas
+        3. Los paneles de contenido son hermanos generales (~) de los radios
+        4. El selector  #tab-web:checked ~ .tabs-contenido .panel-web  muestra solo el panel activo
+        5. ::after en el label activo crea la línea inferior animada
+        6. El primero viene marcado por defecto con checked
+    -->
+
+    <div class="tabs-wrapper">
+
+        <!-- Radios ocultos (accesibles para lectores de pantalla, no display:none) -->
+        <input type="radio" name="plataforma" id="tab-web" class="tab-radio" checked>
+        <input type="radio" name="plataforma" id="tab-ios" class="tab-radio">
+        <input type="radio" name="plataforma" id="tab-android" class="tab-radio">
+
+        <!-- Etiquetas que actúan como pestañas visuales -->
+        <div class="tabs-nav">
+            <label for="tab-web" class="tab-label">
+                <span>🌐 Web</span>
+            </label>
+            <label for="tab-ios" class="tab-label">
+                <span>🍎 iOS</span>
+            </label>
+            <label for="tab-android" class="tab-label">
+                <span>🤖 Android</span>
+            </label>
+        </div>
+
+        <!-- Contenedor de paneles: hermano general (~) de los radios -->
+        <div class="tabs-contenido">
+
+            <!-- Panel Web -->
+            <div class="tab-panel panel-web">
+                <h2 class="titulo2">Plataforma Web</h2>
+                <h2 class="titulo-seccion">¿Qué incluye el desarrollo web?</h2>
+                <div class="opciones">
+                    <label class="Estilo-label">
+                        <input type="checkbox">
+                        <div class="card1">
+                            <h2>Web</h2>
+                            <img src="./Web.png" alt="Web">
+                            <p>Apps y sitios web interactivos.</p>
+                        </div>
+                    </label>
+                    <label class="Estilo-label">
+                        <input type="checkbox">
+                        <div class="card1">
+                            <h2>PWA</h2>
+                            <img src="./Web.png" alt="PWA">
+                            <p>Progressive Web Apps multiplataforma.</p>
+                        </div>
+                    </label>
+                </div>
+            </div>
+
+            <!-- Panel iOS -->
+            <div class="tab-panel panel-ios">
+                <h2 class="titulo2">Plataforma iOS</h2>
+                <h2 class="titulo-seccion">¿Qué incluye el desarrollo iOS?</h2>
+                <div class="opciones">
+                    <label class="Estilo-label">
+                        <input type="checkbox">
+                        <div class="card1">
+                            <h2>iOS</h2>
+                            <img src="./ios.webp" alt="iOS">
+                            <p>Apps para iPhones y iPads.</p>
+                        </div>
+                    </label>
+                    <label class="Estilo-label">
+                        <input type="checkbox">
+                        <div class="card1">
+                            <h2>Swift</h2>
+                            <img src="./ios.webp" alt="Swift">
+                            <p>Desarrollo nativo con Swift/SwiftUI.</p>
+                        </div>
+                    </label>
+                </div>
+            </div>
+
+            <!-- Panel Android -->
+            <div class="tab-panel panel-android">
+                <h2 class="titulo2">Plataforma Android</h2>
+                <h2 class="titulo-seccion">¿Qué incluye el desarrollo Android?</h2>
+                <div class="opciones">
+                    <label class="Estilo-label">
+                        <input type="checkbox">
+                        <div class="card1">
+                            <h2>Android</h2>
+                            <img src="./android.webp" alt="Android">
+                            <p>Apps para dispositivos Android.</p>
+                        </div>
+                    </label>
+                    <label class="Estilo-label">
+                        <input type="checkbox">
+                        <div class="card1">
+                            <h2>Kotlin</h2>
+                            <img src="./android.webp" alt="Kotlin">
+                            <p>Desarrollo nativo con Kotlin/Jetpack.</p>
+                        </div>
+                    </label>
+                </div>
+            </div>
+
+        </div><!-- /tabs-contenido -->
+
+    </div><!-- /tabs-wrapper -->
+
+    <section class="botones">
+        <nav class="nav">
+            <a class="nav-completo" href="./index1.html">Anterior</a>
+        </nav>
+        <nav class="nav">
+            <a class="nav-completo" href="./index3.html">Siguiente</a>
+        </nav>
+    </section>
+ 
+</section>
+<footer class="footer">
+
+    <div class="redes">
+        <a href="" class="red-social">GitHub</a>
+        <a href="" class="red-social">Email</a>
+    </div>
+
+    <p>© 2025 Todos los derechos reservados</p>
+
+</footer>
+
+</body>
+
+</html>

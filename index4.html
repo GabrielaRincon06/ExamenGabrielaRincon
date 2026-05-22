@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto</title>
+    <link rel="stylesheet" href="./styles.css">
+</head>
+
+<body>
+
+<section class="seccion seccion-oscura">
+
+    <div class="contenedor">
+
+        <div class="contador-de-pasos">
+            <h3 class="titulo-seccion4">Paso 4 de 4: Contactanos</h3>
+
+            <div class="barra-pasos">
+                <div class="line"></div>
+                <div class="line-active" style="width: 75%;"></div>
+
+                <div class="step step-active"></div>
+                <div class="step"></div>
+                <div class="step"></div>
+                <div class="step"></div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- ============================================================
+         EXAMEN 4: Toggle Switch Accesible con CSS Puro
+         Objetivo: Interruptor visual con checkbox HTML + CSS puro.
+         Usa ::before y ::after, :checked + transform, sin display:none.
+         ============================================================ -->
+
+    <!--
+        EXAMEN 4 - Cómo funciona el Toggle Switch:
+        1. <input type="checkbox" class="toggle-input"> está visualmente oculto con
+           position absolute + opacity:0 + width/height:0 (NO display:none → accesible)
+        2. El <label class="toggle-label"> tiene ::before (pista) y ::after (círculo)
+        3. Con :checked en el input, el selector adyacente (+) llega al label
+           y mueve el ::after con transform: translateX(), cambia colores
+        4. El texto "Modo oscuro / Modo claro" cambia de opacidad según el estado
+        5. transition suave en todos los cambios visuales
+    -->
+    <div class="toggle-seccion">
+        <h2 class="toggle-titulo">Preferencias de contacto</h2>
+
+        <div class="toggle-grupo">
+            <!-- El input NO usa display:none para mantener accesibilidad en lectores de pantalla -->
+            <input type="checkbox" id="toggle-notificaciones" class="toggle-input" checked>
+            <label for="toggle-notificaciones" class="toggle-label"></label>
+            <!-- Los textos cambian de opacidad según el estado del checkbox -->
+            <span class="toggle-texto-off">Notificaciones desactivadas</span>
+            <span class="toggle-texto-on">Notificaciones activadas</span>
+        </div>
+
+        <div class="toggle-grupo">
+            <input type="checkbox" id="toggle-newsletter" class="toggle-input">
+            <label for="toggle-newsletter" class="toggle-label"></label>
+            <span class="toggle-texto-off">Sin newsletter</span>
+            <span class="toggle-texto-on">Suscrito al newsletter</span>
+        </div>
+
+        <div class="toggle-grupo">
+            <input type="checkbox" id="toggle-llamadas" class="toggle-input">
+            <label for="toggle-llamadas" class="toggle-label"></label>
+            <span class="toggle-texto-off">Sin llamadas</span>
+            <span class="toggle-texto-on">Acepto llamadas comerciales</span>
+        </div>
+    </div>
+
+<section class="contenedor2">
+
+    <div class="parent">
+
+        <div class="div1">
+
+            <h2 class="titulo-seccion">Contacto</h2>
+
+            <div class="contacto-contenedor">
+
+                <form class="formulario">
+
+                    <label for="nombre">Nombre</label>
+                    <input type="text" id="nombre" placeholder="Tu nombre" class="input">
+
+                    <label for="correo">Correo</label>
+                    <input type="email" id="correo" placeholder="Escribe tu email" class="input">
+
+                    <label for="mensaje">Mensaje</label>
+
+                    <textarea id="mensaje"
+                        placeholder="Escribe tu mensaje..."
+                        class="input textarea"></textarea>
+
+                    <button type="submit" class="boton">
+                        Enviar mensaje
+                    </button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+        <!-- ============================================================
+             EXAMEN 2: Acordeón de Preguntas Frecuentes con HTML y CSS Puro
+             Objetivo: Componente FAQ con <details>/<summary>, sin JavaScript.
+             Usa ::after para el ícono, transform para rotarlo, details[open].
+             ============================================================ -->
+
+        <!--
+            EXAMEN 2 - Cómo funciona el Acordeón:
+            1. <details> es la etiqueta semántica del acordeón; al hacer clic en
+               <summary> el navegador agrega/quita el atributo "open" sin JS
+            2. summary::marker { display:none } elimina el triángulo por defecto
+            3. summary::after crea el ícono "+" con CSS puro
+            4. details[open] summary::after rota el ícono 45° (de + a ×) con transform + transition
+            5. details[open] aplica estilos distintos al contenedor (borde, fondo)
+            6. La expansión del contenido es suave gracias a animation en .faq-cuerpo
+        -->
+        <section class="recursos-educativos faq-seccion">
+
+            <h2>Preguntas Frecuentes</h2>
+
+            <details class="faq-item">
+                <summary class="faq-pregunta">¿Cuánto tiempo toma desarrollar mi proyecto?</summary>
+                <div class="faq-cuerpo">
+                    <p>El tiempo varía según la complejidad. Un proyecto web básico toma entre 4 y 8 semanas; uno más robusto con backend e integraciones puede tardar de 3 a 6 meses.</p>
+                </div>
+            </details>
+
+            <details class="faq-item">
+                <summary class="faq-pregunta">¿Qué tecnologías utilizan?</summary>
+                <div class="faq-cuerpo">
+                    <p>Trabajamos con React, Node.js, bases de datos SQL y NoSQL, Docker para despliegue y las mejores prácticas de cada plataforma (Swift para iOS, Kotlin para Android).</p>
+                </div>
+            </details>
+
+            <details class="faq-item">
+                <summary class="faq-pregunta">¿Cuál es el costo mínimo de un proyecto?</summary>
+                <div class="faq-cuerpo">
+                    <p>El costo mínimo parte de $5,000 USD para un MVP funcional. Proyectos más completos con diseño, backend y múltiples plataformas parten de $25,000 USD.</p>
+                </div>
+            </details>
+
+            <details class="faq-item">
+                <summary class="faq-pregunta">¿Ofrecen soporte post-lanzamiento?</summary>
+                <div class="faq-cuerpo">
+                    <p>Sí. Ofrecemos planes de mantenimiento mensual que incluyen actualizaciones de seguridad, corrección de errores y mejoras menores durante los primeros 6 meses.</p>
+                </div>
+            </details>
+
+        </section>
+</section>
+
+    </div>
+    <nav class="nav">
+         <a class="nav-completo" href="./index3.html">Anterior</a>
+    </nav>
+</section>
+
+
+<footer class="footer">
+
+    <div class="redes">
+        <a href="" class="red-social">GitHub</a>
+        <a href="" class="red-social">Email</a>
+    </div>
+
+    <p>© 2025 Todos los derechos reservados</p>
+
+</footer>
+
+</body>
+
+</html>
